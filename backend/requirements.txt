@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+opencv-python-headless
+numpy
+supervision
+ultralytics
+python-multipart
+scikit-learn>=1.0.0
+mediapipe>=0.9.0
+joblib
